@@ -78,3 +78,7 @@ dobot-ros/dobot_ros/web/settings/table_plane_for_tester.json
 
 # Policy run traces (per-run JSON, regenerated constantly)
 dobot-ros/dobot_ros/policies/traces/*.json
+
+# Claude Code per-machine state
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
